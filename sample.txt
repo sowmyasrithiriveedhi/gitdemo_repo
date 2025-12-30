@@ -1,1 +1,1 @@
-this is a sample file to store in git information
+this is a sample file to store in git information"this file contains some information related to "
